@@ -7,3 +7,5 @@ UI/node_modules/
 UI/dist/
 __pycache__/
 *.pyc
+.env
+*.db
