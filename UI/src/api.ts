@@ -4,7 +4,7 @@ const BASE_URL = ((import.meta as ImportMeta & { env?: { VITE_API_BASE_URL?: str
 
 export async function checkBackendHealth(): Promise<boolean> {
   try{
-    const res = await fetch('${BASE_URL}/health', { signal: AbortSignal.timeout(2500) });
+    const res = await fetch(`${BASE_URL}/health`, { signal: AbortSignal.timeout(2500) });
     return res.ok;
   }
   catch{
