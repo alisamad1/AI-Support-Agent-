@@ -4,7 +4,7 @@ import os
 import traceback
 from contextlib import asynccontextmanager
 from typing import Any
-from app.config import settings
+
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
